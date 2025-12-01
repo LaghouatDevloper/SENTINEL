@@ -1,0 +1,8 @@
+{
+  "name": "SentinelAI - Advanced Surveillance Architecture",
+  "description": "A comprehensive security framework leveraging Generative AI for real-time video content analysis, threat detection, and intelligent monitoring.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
